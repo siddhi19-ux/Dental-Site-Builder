@@ -1,0 +1,45 @@
+Task: Build a high-end, modern, and interactive Dental Clinic website.
+
+Core Aesthetic: Use a "Modern Medical" design system—clean white spaces, soft blue/teal accents (#0F766E), high-quality typography (Inter or Montserrat), and rounded corners (2xl). The UI should look like a premium SaaS product, not a generic template.
+
+Tech Stack (Required for Vercel Compatibility):
+
+Framework: Next.js (App Router) using TypeScript.
+
+Styling: Tailwind CSS.
+
+Animations: Framer Motion (use it for scroll-reveals, hover effects on service cards, and smooth page transitions).
+
+Icons: Lucide-React.
+
+Components: Shadcn/UI for accessible, modern components (Accordions, Dialogs, Tabs).
+
+Pages & Features:
+
+Home Page: Hero section with a "Book Appointment" CTA, a floating "Stats" bar (e.g., 10k+ Patients), and a "Why Choose Us" section.
+
+Services: Interactive grid of dental services (General, Cosmetic, Orthodontics). Each card should have a subtle hover animation using Framer Motion.
+
+Booking System: A clean, multi-step booking form (Client-side validation included).
+
+Gallery: A "Before & After" slider component for dental transformations.
+
+Testimonials: An auto-sliding or marquee-style testimonial section.
+
+Footer: Includes location (Google Maps embed placeholder), hours, and social links.
+
+Deployment & Stability Requirements:
+
+Strict Type Checking: Ensure all TypeScript interfaces are defined so the build does not fail in Vercel.
+
+Zero Replit Dependencies: Do not use Replit-specific database or auth objects directly in the frontend code; keep them modular so they don't break on external hosts.
+
+Vercel Optimization: Generate a standard package.json with next build as the build script. Ensure all images use the Next.js <Image /> component for optimization.
+
+Error Prevention: Ensure no any types are used and all hooks are properly called within the use client directive where necessary to avoid SSR errors.
+
+Interactive Elements:
+
+Implement a "Sticky Header" that shrinks on scroll.
+
+Add a "Reveal on Scroll" effect for all major sections using framer-motion.
